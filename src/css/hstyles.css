@@ -479,7 +479,7 @@ p.indent {
 }
 
 .def {
-    background-color: #f5f0f0;
+    background-color: #f5d0d01a;
     border-radius: 5px;
     padding: 10px;
 }
@@ -497,7 +497,7 @@ p.indent {
 
 
 .claim {
-    background-color: #f3ece4;
+    background-color: #fce6cd28;
     padding: 5px;
     border-radius: 5px;
 }
@@ -514,7 +514,7 @@ p.indent {
 }
 
 .pf {
-    background-color: rgb(240, 255, 252);
+    background-color: rgba(240, 255, 252, 0.115);
     padding: 10px;
     border-radius: 5px;
 

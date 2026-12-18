@@ -1,7 +1,7 @@
 ---
 title: Adherence-Limit Points
 layout: default
-tags: Analysis
+tags: Math
 categories: Farm
 ---
 
