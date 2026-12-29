@@ -85,7 +85,16 @@
                     </p>
                 </div> -->
 
-                <div class="acad-item gauge-fields">
+                <div class="acad-item" data-href="/src/docs/AGQ-CDT/shubhang_instanton_topology.pdf">
+                    <h2>An Introduction to Instanton Topology.</h2>
+                    <p class="acad-tag">Project Notes_</p>
+                    <p class="acad-description">Notes on how gauge theory helps us study low-dimensional topology.
+                        Starting from de Rham & Morse theory, Chern-Weil theory and the Chern-Simons functional, through
+                        Heegaard splittings, Dehn surgery and the Casson invariant, building towards Instanton Floer
+                        Homology.</p>
+                </div>
+
+                <div class="acad-item gauge-fields" data-href="/src/docs/AGQ-CDT/shubhang_gauge_theory.pdf">
                     <h2>Geometric & Topological Aspects of Gauge Theory.</h2>
                     <p class="acad-tag">Semester Project (Extended)_</p>
                     <p class="acad-description">On the geometric foundations of gauge theory and
@@ -95,7 +104,15 @@
                     <img src="/src/vector/gaugefields.svg" alt="" class="acad-item-img">
                 </div>
 
-                <div class="acad-item">
+                <div class="acad-item" data-href="/src/docs/AGQ-CDT/shubhang_rotations_riemannian_geometry.pdf">
+                    <h2>Rotations & Riemannian Geometry.</h2>
+                    <p class="acad-tag">Exposition_</p>
+                    <p class="acad-description">On rotations and the groups SO(n), what they become on non-Euclidean
+                        spaces, and the local to global questions of Riemannian geometry that naturally demand a fiber
+                        bundle treatment.</p>
+                </div>
+
+                <div class="acad-item" data-href="/src/docs/AGQ-CDT/shubhang_masters_thesis.pdf">
                     <h2>AdS/CFT Correspondence & Conformal Geometry.</h2>
                     <p class="acad-tag">Master's Thesis_</p>
                     <p class="acad-description">Studied Riemannian geometry, AdS geometry, structure of 2d CFTs, and
@@ -103,7 +120,7 @@
                         equivalent AdS/CFT prescriptions. Related Fefferman & Graham conformal invariants (the ambient
                         metric framework) to some formal aspects of conformal boundary in AdS/CFT.</p>
                 </div>
-                <div class="acad-item">
+                <div class="acad-item" data-href="/src/docs/AGQ-CDT/shubhang_manifolds_lecture_notes.pdf">
                     <h2>Smooth Manifolds.</h2>
                     <p class="acad-tag">Lecture Notes_</p>
                     <p class="acad-description">Lecture notes on manifolds, tangent spaces, submanifolds, vector
@@ -130,13 +147,32 @@
                         Exposition X Sci. Com X Teaching_
                     </p>
                 </div> -->
-                <div class="acad-item">
+                <div class="acad-item" data-href="/src/docs/AGQ-CDT/shubhang_ideas_of_mathematics.pdf">
+                    <h2>Ideas of Mathematics.</h2>
+                    <p class="acad-tag">Exposition X Sci. Com X Teaching_</p>
+                    <p class="acad-description">Companion notes in mathematics to aid in internalising/recalling the ideas and
+                        also teaching.</p>
+                </div>
+                <div class="acad-item" data-href="/src/docs/AGQ-CDT/shubhang_quantum_field_theory.pdf">
+                    <h2>Ideas of Quantum Field Theory.</h2>
+                    <p class="acad-tag">Exposition X Sci. Com X Teaching_</p>
+                    <p class="acad-description">An article on the origins of QFT, perturbative calculations using Feynman
+                        diagrams to derive the coloumb potential and renormalization theory to calculate the anomalous
+                        magnetic moment of electron.</p>
+                </div>
+                <div class="acad-item" data-href="/src/docs/AGQ-CDT/shubhang_open_lab_energy_transfer_circuits.pdf">
                     <h2>Energy Transfer in Electric Circuits.</h2>
                     <p class="acad-tag">Semester Project_</p>
                     <p class="acad-description">Built a 39m long transmission-line model to demonstrate the artefacts of
                         a field-based (Poynting vector) energy transfer. Recorded nanosecond level voltage steps
                         (40-140ns) across the load using a GHz oscilloscope.</p>
                     <!-- <img class="acad-item-img energy-transfer" src="src/vector/energy-transfer-in-circuits.png" alt=""> -->
+                </div>
+                <div class="acad-item" data-href="/src/docs/AGQ-CDT/shubhang_term_paper_FDM.pdf">
+                    <h2>Finite Difference Methods for the Laplace Equation.</h2>
+                    <p class="acad-tag">Term Paper_</p>
+                    <p class="acad-description">Solved the Laplace equation on rectangular domains with finite difference
+                        methods, comparing the Gauss-Seidel, Successive Over-Relaxation and Multigrid methods.</p>
                 </div>
             </div>
         </section>
@@ -159,6 +195,15 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
     <script src="/src/js/script.js"></script>
+    <script>
+        // clicking an academic item opens its document
+        document.querySelectorAll('.acad-item[data-href]').forEach(function (item) {
+            item.style.cursor = 'pointer';
+            item.addEventListener('click', function () {
+                window.location.href = item.dataset.href;
+            });
+        });
+    </script>
 
 
 
